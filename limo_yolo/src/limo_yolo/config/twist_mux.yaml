@@ -1,0 +1,11 @@
+twist_mux:
+  ros__parameters:
+    topics:
+      boop:
+        topic: /cmd_vel_boop
+        timeout: 0.2
+        priority: 100
+      explore:
+        topic: /cmd_vel_explore
+        timeout: 0.2
+        priority: 50
