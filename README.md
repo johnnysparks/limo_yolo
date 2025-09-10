@@ -9,6 +9,9 @@ Using YOLOv8 for object detection, the robot can:
 - **Boop**: drive toward the target while keeping a safe standoff.
 - **State Manager**: publish robot state (`discover | localize | track | boop | idle`).
 
+
+<img width="1790" height="982" alt="Screenshot 2025-09-10 at 12 23 10 AM" src="https://github.com/user-attachments/assets/ff5f6bbd-5cde-41d6-ba4b-2bf5006f2abe" />
+
 ---
 
 ## 🛠️ Requirements
@@ -44,6 +47,7 @@ limo_yolo/
 ### 🚀 Setup
 
 ```bash
+
 colcon build --packages-select limo_yolo --symlink-install
 source install/setup.bash
 
